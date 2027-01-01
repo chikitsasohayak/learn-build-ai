@@ -16,4 +16,8 @@ This repository is the public study library for Learn Build AI: lesson PDFs and 
   - Code: `code/m01-python/01_hello.py`
   - Video: https://youtu.be/p_8_7NTD3Zw
 
+- Lesson 2 — Values, Variables and Assignment
+  - PDF: `pdfs/m01-python/M01-Python-L02-values-variables-and-assignment-v1.0.pdf`
+  - Code: `code/m01-python/02_variables.py`
+
 Only approved public materials are published here.
