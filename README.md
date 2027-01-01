@@ -24,4 +24,8 @@ This repository is the public study library for Learn Build AI: lesson PDFs and 
   - PDF: `pdfs/m01-python/M01-Python-L03-data-types-v1.0.pdf`
   - Code: `code/m01-python/03_data_types.py`
 
+- Lesson 4 — Ask the User: input() and Type Conversion
+  - PDF: `pdfs/m01-python/M01-Python-L04-input-and-type-conversion-v1.0.pdf`
+  - Code: `code/m01-python/04_input.py`
+
 Only approved public materials are published here.
