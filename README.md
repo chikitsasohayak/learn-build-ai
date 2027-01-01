@@ -20,4 +20,8 @@ This repository is the public study library for Learn Build AI: lesson PDFs and 
   - PDF: `pdfs/m01-python/M01-Python-L02-values-variables-and-assignment-v1.0.pdf`
   - Code: `code/m01-python/02_variables.py`
 
+- Lesson 3 — Data Types: What Kind of Value Is It?
+  - PDF: `pdfs/m01-python/M01-Python-L03-data-types-v1.0.pdf`
+  - Code: `code/m01-python/03_data_types.py`
+
 Only approved public materials are published here.
